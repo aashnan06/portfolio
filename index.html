@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aashna Nanal</title>
+
+    <!-- Fonts & Icons -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<canvas id="wave-bg"></canvas>
+
+    <!-- ☰ MENU -->
+    <nav class="nav">
+        <div class="menu-icon" onclick="toggleMenu()">
+            <i class="fas fa-bars"></i>
+        </div>
+        <div class="menu" id="menu">
+            <a href="#about">About</a>
+            <a href="#experience">Experience</a>
+            <a href="#projects">Projects</a>
+            <a href="#skills">Skills</a>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero">
+        <img src="assets/profile.jpg" alt="Aashna Nanal" class="profile-pic">
+        <h1>Aashna Nanal</h1>
+
+        <div class="socials">
+            <a href="https://mail.google.com/mail/?view=cm&fs=1&to=aashnananal@gmail.com" target="_blank">
+                <i class="fas fa-envelope"></i>
+            </a>
+
+            <a href="https://github.com/aashnan06" target="_blank"><i class="fab fa-github"></i></a>
+            <a href="https://linkedin.com/in/aashnan" target="_blank"><i class="fab fa-linkedin"></i></a>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about">
+        <h2>About Me</h2>
+        <div class="card about-card">
+            <p>
+                I’m a <span class="highlight">Computer Science</span> student at the <span class="highlight">University
+                    of Maryland, College Park</span>, with a minor in <span class="highlight">Mathematics</span>. I’m a
+                member of the <span class="highlight">Data Justice Scholars Program</span>, where I explore the ethical
+                and equitable use of data in society. I’m passionate about leveraging AI and
+                    data-driven tools to create solutions that empower communities, promote equity, and make technology
+                    accessible for social impact.
+            </p>
+            <p>
+                I enjoy combining <span class="highlight">technical skills</span> with <span
+                    class="highlight">problem-solving creativity</span> to design solutions that are both innovative and
+                socially responsible. Whether it’s <span class="highlight">developing full-stack applications</span>,
+                <span class="highlight">analyzing data</span>, or <span class="highlight">automating workflows</span>, I
+                aim to use technology to make a meaningful difference.
+            </p>
+        </div>
+    </section>
+
+
+
+    <!-- EXPERIENCE -->
+    <!-- EXPERIENCE -->
+    <!-- EXPERIENCE -->
+    <section id="experience">
+        <h2>Experience</h2>
+        <div class="grid">
+            <!-- Wiggle Room Dance Workshop -->
+            <div class="card">
+                <h3 class="role">Data and Automation Engineer</h3>
+                <p class="institution">Wiggle Room Dance Workshop <span class="location">| College Park, MD</span></p>
+                <div class="date-box">June 2025 – Present</div>
+                <ul class="description">
+                    <li>Built Google Apps Script tools to synchronize master and target Google Docs, reducing manual
+                        updates</li>
+                    <li>Created dynamic Google Sheets calendars to manage member tasks and improve event coordination
+                    </li>
+                    <li>Led technical development for the workshop initiative</li>
+                </ul>
+            </div>
+
+            <!-- Nordstrom -->
+            <div class="card">
+                <h3 class="role">Security Ambassador</h3>
+                <p class="institution">Nordstrom <span class="location">| San Jose, CA</span></p>
+                <div class="date-box">July 2025 – August 2025</div>
+                <ul class="description">
+                    <li>Monitored sales floor through camera systems and hands-on methods to identify anomalies,
+                        applying strong tech literacy to prevent shrinkage</li>
+                    <li>Tracked purchase data and conducted inventory audits</li>
+                </ul>
+            </div>
+
+            <!-- AIM Scholar -->
+            <div class="card">
+                <h3 class="role">Incoming AIM Scholar</h3>
+                <p class="institution">University of Maryland <span class="location">| College Park, MD</span></p>
+                <div class="date-box">Spring 2026</div>
+                <ul class="description">
+                    <li>Selected to work with the Artificial Intelligence Interdisciplinary Institute at Maryland on
+                        DataViz, a tool enabling communities to transform raw data into accessible, meaningful, and
+                        actionable visualizations</li>
+                </ul>
+            </div>
+
+            <!-- Teaching Assistant -->
+            <div class="card">
+                <h3 class="role">Incoming Teaching Assistant – Data Justice</h3>
+                <p class="institution">University of Maryland</p>
+                <div class="date-box">Spring 2026</div>
+                <ul class="description">
+                    <li>Support classroom instruction and facilitate in-class activities for a Data Justice–focused
+                        curriculum</li>
+                    <li>Assist with grading, office hours, and mentoring students on data ethics and responsible
+                        computing</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- PROJECTS -->
+    <!-- PROJECTS -->
+    <!-- PROJECTS -->
+    <section id="projects" class="projects">
+        <h2>Projects</h2>
+        <div class="grid">
+            <!-- TaskWhiz -->
+            <div class="card">
+                <h3 class="project-name">
+                    TaskWhiz
+                    <span class="date-inline">Winter 2026</span>
+                </h3>
+                <div class="tools">
+                    <span>Node.js</span>
+                    <span>React</span>
+                    <span>Ollama (LLaMA-3)</span>
+                    <span>Google Docs/Sheets API</span>
+                </div>
+                <ul class="description">
+                    <li>Built a full-stack task summarization app using React and Node.js</li>
+                    <li>Leverages local LLaMA-3 inference via Ollama to transform unstructured task lists</li>
+                    <li>Integrated with Google Docs and Sheets</li>
+                </ul>
+                <a href="https://github.com/YOUR_REPO_FOR_TASKWHIZ" target="_blank" class="github">
+                    <i class="fab fa-github"></i>
+                </a>
+            </div>
+
+            <!-- Stride -->
+            <div class="card">
+                <h3 class="project-name">
+                    Stride
+                    <span class="date-inline">Fall 2025</span>
+                </h3>
+                <div class="tools">
+                    <span>React Native</span>
+                    <span>Node.js</span>
+                    <span>Gemini API</span>
+                    <span>ElevenLabs API</span>
+                    <span>Expo</span>
+                </div>
+                <ul class="description">
+                    <li>Developed a mobile safety app with a phone-call-style UI</li>
+                    <li>Integrated Gemini for dynamic conversation scripts and ElevenLabs for lifelike audio synthesis
+                    </li>
+                    <li>Coordinated multiple AI APIs to deliver real-time, end-to-end audio experiences</li>
+                </ul>
+                <a href="https://github.com/YOUR_REPO_FOR_STRIDE" target="_blank" class="github">
+                    <i class="fab fa-github"></i>
+                </a>
+            </div>
+
+            <!-- Room Bloom -->
+            <div class="card">
+                <h3 class="project-name">
+                    Room Bloom
+                    <span class="date-inline">Spring 2025</span>
+                </h3>
+                <div class="tools">
+                    <span>React Native</span>
+                    <span>Expo</span>
+                    <span>Google Cloud Vision</span>
+                    <span>JavaScript</span>
+                </div>
+                <ul class="description">
+                    <li>Built a gamified mobile app that motivates users to complete cleaning tasks</li>
+                    <li>Analyzes before-and-after images with Google Cloud Vision</li>
+                    <li>Computes scores and awards customizable virtual rewards</li>
+                </ul>
+                <a href="https://github.com/YOUR_REPO_FOR_ROOMBLOOM" target="_blank" class="github">
+                    <i class="fab fa-github"></i>
+                </a>
+            </div>
+
+            <!-- AP Course Picker -->
+            <div class="card">
+                <h3 class="project-name">
+                    AP Course Picker
+                    <span class="date-inline">Summer 2023</span>
+                </h3>
+                <div class="tools">
+                    <span>MIT App Inventor</span>
+                    <span>Mobile App Development</span>
+                </div>
+                <ul class="description">
+                    <li>Designed a mobile application to help high school students forecast and select Advanced
+                        Placement courses</li>
+                    <li>Awarded Congressional App Challenge Winner (Oregon District 1)</li>
+                </ul>
+            </div>
+
+            <!-- Pneumonia Detection Model -->
+            <div class="card">
+                <h3 class="project-name">
+                    Pneumonia Detection Model
+                    <span class="date-inline">Summer 2023</span>
+                </h3>
+                <div class="tools">
+                    <span>Python</span>
+                    <span>Neural Networks</span>
+                </div>
+                <ul class="description">
+                    <li>Participated in a guided summer program implementing a neural network to classify pneumonia from
+                        X-ray images</li>
+                    <li>Worked from a provided template to understand model architecture, training workflows, and
+                        evaluation metrics</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- SKILLS -->
+    <section id="skills">
+        <h2>My Skills</h2>
+        <div class="skills-container">
+
+            <!-- Programming Languages -->
+            <div class="skills-card lang-card">
+                <h3>Programming Languages</h3>
+                <div class="skills-grid">
+                    <div class="skill">
+                        <i class="fas fa-java"></i>
+                        <span>Java</span>
+                    </div>
+                    <div class="skill">
+                        <i class="fab fa-python"></i>
+                        <span>Python</span>
+                    </div>
+                    <div class="skill">
+                        <i class="fas fa-c"></i>
+                        <span>C</span>
+                    </div>
+                    <div class="skill">
+                        <i class="fas fa-code"></i>
+                        <span>HTML/CSS</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Frameworks & Libraries -->
+            <div class="skills-card framework-card">
+                <h3>Frameworks & Libraries</h3>
+                <div class="skills-grid">
+                    <div class="skill">
+                        <i class="fab fa-react"></i>
+                        <span>React</span>
+                    </div>
+                    <div class="skill">
+                        <i class="fas fa-mobile-alt"></i>
+                        <span>React Native</span>
+                    </div>
+                    <div class="skill">
+                        <i class="fab fa-node"></i>
+                        <span>Node.js</span>
+                    </div>
+                    <div class="skill">
+                        <i class="fas fa-box"></i>
+                        <span>Expo</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Developer Tools -->
+            <div class="skills-card tools-card">
+                <h3>Developer Tools</h3>
+                <div class="skills-grid">
+                    <div class="skill">
+                        <i class="fab fa-github"></i>
+                        <span>Git / GitHub</span>
+                    </div>
+                    <div class="skill">
+                        <i class="fas fa-laptop-code"></i>
+                        <span>VS Code</span>
+                    </div>
+                    <div class="skill">
+                        <i class="fas fa-scroll"></i>
+                        <span>Google Apps Script</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Miscellaneous -->
+            <div class="skills-card misc-card">
+                <h3>Miscellaneous</h3>
+                <div class="skills-grid">
+                    <div class="skill">
+                        <i class="fas fa-plug"></i>
+                        <span>API Integration</span>
+                    </div>
+                    <div class="skill">
+                        <i class="fas fa-cloud"></i>
+                        <span>Google Workspace</span>
+                    </div>
+                    <div class="skill">
+                        <i class="fas fa-puzzle-piece"></i>
+                        <span>OOP</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+
+
+    <script src="script.js"></script>
+    <script>
+const canvas = document.getElementById('wave-bg');
+const ctx = canvas.getContext('2d');
+
+let mouseX = 0;
+let mouseY = 0;
+document.addEventListener('mousemove', e => {
+  mouseX = e.clientX / window.innerWidth;
+  mouseY = e.clientY / window.innerHeight;
+});
+
+function resizeCanvas() {
+  canvas.width = window.innerWidth;
+  canvas.height = window.innerHeight;
+}
+resizeCanvas();
+window.addEventListener('resize', resizeCanvas);
+
+// Wave class
+class Wave {
+  constructor(options) {
+    this.baseY = options.y;
+    this.amplitude = options.amplitude;
+    this.wavelength = options.wavelength;
+    this.speed = options.speed;
+    this.offset = Math.random() * 1000;
+    this.color = options.color;
+  }
+
+  draw(time) {
+    ctx.beginPath();
+    ctx.moveTo(0, canvas.height);
+
+    // Mouse influence for slight interactive motion
+    const mouseOffsetX = mouseX * 50 - 25; // -25 to 25 px
+    const mouseOffsetY = mouseY * 50 - 25;
+
+    for (let x = 0; x <= canvas.width; x++) {
+      const y =
+        this.baseY +
+        Math.sin((x + time * this.speed * 100 + this.offset) / this.wavelength) * this.amplitude +
+        mouseOffsetY;
+      ctx.lineTo(x, y);
+    }
+    ctx.lineTo(canvas.width, canvas.height);
+    ctx.closePath();
+
+    // Animate gradient color shift
+    const gradient = ctx.createLinearGradient(0, 0, 0, canvas.height);
+    const timeShift = (Math.sin(time + this.offset) + 1) / 2; // 0 → 1
+    gradient.addColorStop(0, `rgba(${66 + 50 * timeShift}, ${45 + 50 * timeShift}, ${120 + 60 * timeShift}, 0.3)`);
+    gradient.addColorStop(1, `rgba(${160 + 40 * timeShift}, ${134 + 40 * timeShift}, ${240 + 40 * timeShift}, 0.05)`);
+
+    ctx.fillStyle = gradient;
+
+    // Glow effect
+    ctx.shadowBlur = 30;
+    ctx.shadowColor = `rgba(160,134,240,0.4)`;
+
+    ctx.fill();
+    ctx.shadowBlur = 0; // reset for next wave
+  }
+}
+
+// Initialize waves
+const waves = [
+  new Wave({ y: 300, amplitude: 50, wavelength: 200, speed: 0.5 }),
+  new Wave({ y: 400, amplitude: 80, wavelength: 300, speed: 0.3 }),
+  new Wave({ y: 500, amplitude: 60, wavelength: 250, speed: 0.4 }),
+];
+
+function animateWaves(timestamp) {
+  const time = timestamp * 0.002; // slow animation
+  ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+  waves.forEach(wave => {
+    wave.draw(time);
+  });
+
+  requestAnimationFrame(animateWaves);
+}
+
+requestAnimationFrame(animateWaves);
+</script>
+<script>
+// Sparkle class
+class Sparkle {
+  constructor() {
+    this.reset();
+  }
+
+  reset() {
+    this.x = Math.random() * canvas.width;
+    this.y = Math.random() * canvas.height;
+    this.size = Math.random() * 3 + 1; // small size
+    this.opacity = Math.random() * 0.5 + 0.3;
+    this.speedY = Math.random() * 0.2 + 0.05; // slow drift up
+    this.color = `rgba(255,255,255,${this.opacity})`;
+  }
+
+  update() {
+    this.y -= this.speedY;
+    // twinkle
+    this.opacity += (Math.random() - 0.5) * 0.05;
+    if (this.opacity < 0.2) this.opacity = 0.2;
+    if (this.opacity > 0.8) this.opacity = 0.8;
+
+    if (this.y < 0) this.reset();
+  }
+
+  draw() {
+    ctx.beginPath();
+    ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
+    ctx.fillStyle = `rgba(255,255,255,${this.opacity})`;
+    ctx.shadowBlur = 10;
+    ctx.shadowColor = "rgba(255,255,255,0.7)";
+    ctx.fill();
+    ctx.shadowBlur = 0;
+  }
+}
+
+// Create sparkles
+let sparkles = [];
+for (let i = 0; i < 50; i++) {
+  sparkles.push(new Sparkle());
+}
+
+// Animate sparkles
+function animateSparkles() {
+  sparkles.forEach(s => {
+    s.update();
+    s.draw();
+  });
+}
+
+// Integrate with waves animation
+function animateAll(timestamp) {
+  const time = timestamp * 0.002;
+  ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+  waves.forEach(wave => wave.draw(time));
+  animateSparkles();
+
+  requestAnimationFrame(animateAll);
+}
+requestAnimationFrame(animateAll);
+</script>
+
+
+
+
+</body>
+
+</html>
